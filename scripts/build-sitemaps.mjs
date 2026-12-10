@@ -90,6 +90,7 @@ const indexXml =
   `\n</sitemapindex>\n`;
 
 fs.writeFileSync(path.join(ROOT, "public", "sitemap-index.xml"), indexXml);
+fs.writeFileSync(path.join(ROOT, "public", "sitemap.xml"), indexXml);
 console.log(
   `Sitemaps built: ${subSitemaps.length} sub-sitemaps covering ${CORE_URLS.length + transactional.length + informational.length} total URLs.`
 );
