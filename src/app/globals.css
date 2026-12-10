@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), "Fraunces", ui-serif, Georgia, serif;
+}
+
+:root {
+  --bg: #faf8f3;
+  --surface: #ffffff;
+  --surface-alt: #f2ede2;
+  --ink: #16231d;
+  --muted: #4b5a53;
+  --accent: #2d5a43;
+  --accent-strong: #1e4230;
+  --cta: #b85d3b;
+  --cta-hover: #9a492b;
+  --border: #e4ddd0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+}
+
+.reveal-up {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.article-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.article-table th {
+  background-color: #16231d;
+  color: #faf8f3;
+  text-align: left;
+  padding: 0.75rem 0.9rem;
+  font-weight: 600;
+}
+
+.article-table td {
+  padding: 0.72rem 0.9rem;
+  border-bottom: 1px solid #e4ddd0;
+  vertical-align: top;
+}
+
+.article-table tbody tr:nth-child(even) {
+  background-color: #f7f3ea;
+}
