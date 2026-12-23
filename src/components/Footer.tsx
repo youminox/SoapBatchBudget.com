@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN } from "@/lib/site";
+import { CLUSTERS, SITE_DOMAIN } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -69,8 +69,17 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-[#24382f] py-5 px-4 text-center text-xs text-[#8da397]">
-        © {new Date().getFullYear()} {SITE_DOMAIN} · Owned &amp; operated by {LEGAL_OWNER.name}, {LEGAL_OWNER.location} ({LEGAL_OWNER.email}). All rights reserved.
+      <div className="border-t border-[#24382f] py-5 px-4 text-center text-xs text-[#8da397] space-y-1">
+        <p>
+          © {new Date().getFullYear()} {SITE_DOMAIN}. This website is owned by{" "}
+          <Link
+            href="/carlos-eden-lingan-borja/"
+            className="text-[#c9d9cf] hover:text-white underline underline-offset-2 font-medium transition"
+          >
+            CARLOS EDEN LINGAN BORJA
+          </Link>
+          . All rights reserved.
+        </p>
       </div>
     </footer>
   );

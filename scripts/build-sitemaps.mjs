@@ -28,6 +28,7 @@ const CORE_URLS = [
   { loc: `${SITE_URL}/`, priority: "1.0", changefreq: "weekly" },
   ...CLUSTERS.map((c) => ({ loc: `${SITE_URL}/category/${c}/`, priority: "0.9", changefreq: "weekly" })),
   { loc: `${SITE_URL}/about/`, priority: "0.6", changefreq: "monthly" },
+  { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, priority: "0.7", changefreq: "monthly" },
   { loc: `${SITE_URL}/affiliate-disclosure/`, priority: "0.4", changefreq: "yearly" },
   { loc: `${SITE_URL}/privacy-policy/`, priority: "0.4", changefreq: "yearly" },
   { loc: `${SITE_URL}/terms-of-service/`, priority: "0.4", changefreq: "yearly" },
