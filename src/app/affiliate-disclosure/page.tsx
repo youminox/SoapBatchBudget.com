@@ -23,7 +23,7 @@ export default function AffiliateDisclosurePage() {
           {SITE_DOMAIN}, owned and operated by <strong>{LEGAL_OWNER.name}</strong> ({LEGAL_OWNER.location}), participates in the Amazon Services LLC Associates Program (United States, tracking ID <code>soapbatchbudget-20</code>) and the Amazon EU Associates Programme for Spain (<code>amazon.es</code>, tracking ID <code>soapbatchbudget-21</code>).
         </p>
         <p>
-          When you click a product comparison link or equipment recommendation card on {SITE_DOMAIN} and complete a qualifying purchase on Amazon, we may receive a small referral commission at zero additional cost to you. All affiliate links are clearly marked with <code>rel=&quot;nofollow sponsored&quot;</code> in accordance with FTC and Google Search Essentials guidelines.
+          When you click a product comparison link or equipment recommendation card on {SITE_DOMAIN} and complete a qualifying purchase on Amazon, we may receive a small referral commission at zero additional cost to you. All affiliate links are clearly disclosed in accordance with FTC guidelines.
         </p>
         <p>
           Product prices, stock availability, and specifications on Amazon can change at any time. Always verify final dimensions, electrical voltage, and capacity directly on the Amazon product listing before purchasing.
